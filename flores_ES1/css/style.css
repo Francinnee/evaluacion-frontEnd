@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.madrid, .barza{
+    height: 100px;
+    width: 100px;
+}
+
+.contenedorm{
+    display: flex;
+    width: 150px;
+}
+
+.rm{
+    display: flex;
+    flex-direction: row;
+    text-align: end;
+    gap: 150px;
+    margin-left: 150px;
+    
+}
+
+.table{
+    height: 300px;
+    width: 500px;
+}
+
